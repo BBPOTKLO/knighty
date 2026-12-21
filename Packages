@@ -8,10 +8,10 @@ Conflicts: com.rezi.veil
 Replaces: com.rezi.veil
 Provides: com.rezi.veil
 Filename: debs/com.rezi.knighty_1.1.30_iphoneos-arm64.deb
-Size: 30308
-MD5sum: 791fd35874b40f987fccbc23f4a001f9
-SHA1: 00f1c1524efaccf292829f5f5d8a014e0ba36424
-SHA256: 176d44d370d410c32a09044ffa1ee70060140f3a8c87c4a3f99420bcae42c2f5
+Size: 30270
+MD5sum: b64348662e728190185fff39dc839daa
+SHA1: 3d638acb23bb2534fdc77f1c0eded85c3e7d68c2
+SHA256: aaea48dd49cb141bf08a8fb31cd549e2805f5491d181a7f9301e5a4ae13958be
 Section: Tweaks
 Homepage: https://github.com/BBPOTKLO/knighty
 Description: Jailbreak detection bypass for iOS 18 rootless (Dopamine 3). Hides filesystem, dyld image lists, VM mappings, URL schemes, Frida port scans, and VPN interfaces while tweaks and Frida stay injected.
