@@ -1,8 +1,8 @@
-# Knighty
+﻿# Knighty
 
 **First jailbreak hider for iOS 18 / Dopamine 3.** Hides the jailbreak from apps without killing tweak injection (unlike Dopamine Hide Jailbreak).
 
-Compiled packages only. Source is not published.
+Full source is in this repo (`src/`, `prefs/`, `Makefile`). Sileo still installs from the `.deb` packages here.
 
 ## Install with Sileo
 
@@ -37,6 +37,14 @@ Respring from Sileo after changing settings if an app still sees the jailbreak.
 ## Choicy
 
 Install Knighty **1.1.28+** before Choicy. For InstaPay / Ana Vodafone: leave Knighty on, disable Crane and Ghost. Do not turn off tweaks for SpringBoard.
+
+## Build locally
+
+```bash
+export THEOS=~/theos
+make clean
+make package THEOS_PACKAGE_SCHEME=rootless FINALPACKAGE=1 ARCHS="arm64 arm64e"
+```
 
 ## What it hides
 

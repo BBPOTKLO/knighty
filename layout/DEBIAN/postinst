@@ -1,0 +1,5 @@
+#!/bin/sh
+# Leftover custom prefs binary from 1.1.0–1.1.3 crashes Settings on A12/A13.
+rm -rf /var/jb/Library/PreferenceBundles/KnightyPrefs.bundle \
+       /Library/PreferenceBundles/KnightyPrefs.bundle
+exit 0

@@ -1,0 +1,16 @@
+Package: com.rezi.knighty
+Name: Knighty
+Version: 1.1.30
+Architecture: iphoneos-arm64
+Description: Jailbreak detection bypass for iOS 18 rootless (Dopamine 3). Hides filesystem, dyld image lists, VM mappings, URL schemes, Frida port scans, and VPN interfaces while tweaks and Frida stay injected.
+Maintainer: Rezi
+Author: Rezi
+Section: Tweaks
+Depends: firmware (>= 15.0), ellekit | mobilesubstrate, preferenceloader, com.opa334.altlist
+Conflicts: com.rezi.veil
+Replaces: com.rezi.veil
+Provides: com.rezi.veil
+Homepage: https://github.com/BBPOTKLO/knighty
+Depiction: https://bbpotklo.github.io/knighty/
+SileoDepiction: https://bbpotklo.github.io/knighty/depiction.json
+Icon: https://bbpotklo.github.io/knighty/CydiaIcon.png

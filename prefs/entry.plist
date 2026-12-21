@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>entry</key>
+	<dict>
+		<key>cell</key>
+		<string>PSLinkCell</string>
+		<key>label</key>
+		<string>Knighty</string>
+		<key>icon</key>
+		<string>icon.png</string>
+	</dict>
+	<key>title</key>
+	<string>Knighty</string>
+	<key>items</key>
+	<array>
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>label</key>
+			<string>Knighty</string>
+			<key>footerText</key>
+			<string>Jailbreak hide stays injected. Sileo, Filza, Settings, and App Store are never hooked. Enable apps in Knighty Applicationlist. InstaPay and Ana Vodafone are always hidden when Knighty is on. Choicy: disable Crane/Ghost in those apps, leave Knighty on, do not disable SpringBoard tweaks.</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>default</key>
+			<true/>
+			<key>defaults</key>
+			<string>com.rezi.knighty</string>
+			<key>key</key>
+			<string>enabled</string>
+			<key>label</key>
+			<string>Enabled</string>
+			<key>PostNotification</key>
+			<string>com.rezi.knighty/ReloadPrefs</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>label</key>
+			<string>Hooks</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>default</key>
+			<true/>
+			<key>defaults</key>
+			<string>com.rezi.knighty</string>
+			<key>key</key>
+			<string>hideFilesystem</string>
+			<key>label</key>
+			<string>Hide Jailbreak Files</string>
+			<key>PostNotification</key>
+			<string>com.rezi.knighty/ReloadPrefs</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>default</key>
+			<true/>
+			<key>defaults</key>
+			<string>com.rezi.knighty</string>
+			<key>key</key>
+			<string>hideDyld</string>
+			<key>label</key>
+			<string>Hide Injected Tweaks</string>
+			<key>PostNotification</key>
+			<string>com.rezi.knighty/ReloadPrefs</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>default</key>
+			<true/>
+			<key>defaults</key>
+			<string>com.rezi.knighty</string>
+			<key>key</key>
+			<string>hideURLSchemes</string>
+			<key>label</key>
+			<string>Hide Cydia / Sileo URLs</string>
+			<key>PostNotification</key>
+			<string>com.rezi.knighty/ReloadPrefs</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>default</key>
+			<true/>
+			<key>defaults</key>
+			<string>com.rezi.knighty</string>
+			<key>key</key>
+			<string>hideFridaPorts</string>
+			<key>label</key>
+			<string>Hide Frida Port Scans</string>
+			<key>PostNotification</key>
+			<string>com.rezi.knighty/ReloadPrefs</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>default</key>
+			<true/>
+			<key>defaults</key>
+			<string>com.rezi.knighty</string>
+			<key>key</key>
+			<string>hideDebugger</string>
+			<key>label</key>
+			<string>Hide Debugger Flag</string>
+			<key>PostNotification</key>
+			<string>com.rezi.knighty/ReloadPrefs</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>label</key>
+			<string>VPN</string>
+			<key>footerText</key>
+			<string>Hide VPN only lies to apps. Your VPN stays connected.</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>default</key>
+			<false/>
+			<key>defaults</key>
+			<string>com.rezi.knighty</string>
+			<key>key</key>
+			<string>hideVPN</string>
+			<key>label</key>
+			<string>Hide VPN</string>
+			<key>PostNotification</key>
+			<string>com.rezi.knighty/ReloadPrefs</string>
+		</dict>
+	</array>
+</dict>
+</plist>
